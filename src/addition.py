@@ -1,6 +1,5 @@
 # app.py
 # This is a test commit
-# Testing the github actions
 def add(a, b):
     return a + b
 
